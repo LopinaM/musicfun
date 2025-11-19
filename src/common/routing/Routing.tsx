@@ -1,4 +1,4 @@
-import { MainPage } from "@/app/MainPage/MainPage";
+import { MainPage } from "@/app/ui/MainPage/MainPage";
 import { ProfilePage } from "@/features/auth/ui/ProfilePage/ProfilePage";
 import { PlaylistsPage } from "@/features/playlists/ui/PlaylistsPage/PlaylistsPage";
 import { TracksPage } from "@/features/tracks/ui/TracksPage/TracksPage";
